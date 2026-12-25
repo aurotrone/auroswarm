@@ -1,0 +1,3 @@
+# `Types`
+
+::: auroswarm.sandbox.types

@@ -1,0 +1,3 @@
+# `Model`
+
+::: auroswarm.voice.model

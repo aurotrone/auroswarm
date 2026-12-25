@@ -1,0 +1,3 @@
+# `Prompts`
+
+::: auroswarm.prompts

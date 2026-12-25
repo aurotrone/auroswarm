@@ -1,0 +1,3 @@
+# `Sandbox`
+
+::: auroswarm.testing.sandbox

@@ -1,0 +1,3 @@
+# `Scope`
+
+::: auroswarm.tracing.scope

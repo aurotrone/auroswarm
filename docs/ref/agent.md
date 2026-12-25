@@ -1,0 +1,3 @@
+# `Agents`
+
+::: auroswarm.agent

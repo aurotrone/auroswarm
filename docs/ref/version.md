@@ -1,0 +1,3 @@
+# `Version`
+
+::: auroswarm.version

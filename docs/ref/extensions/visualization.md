@@ -1,0 +1,3 @@
+# `Visualization`
+
+::: auroswarm.extensions.visualization

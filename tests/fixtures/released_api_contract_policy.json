@@ -1,0 +1,815 @@
+{
+  "canonical_imports": [
+    {
+      "canonical_module": "agents",
+      "canonical_name": "InputItem",
+      "module": "auroswarm.items",
+      "name": "InputItem"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "InvalidModelStep",
+      "module": "auroswarm.testing",
+      "name": "InvalidModelStep"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "ModelCall",
+      "module": "auroswarm.testing",
+      "name": "ModelCall"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "ModelScriptError",
+      "module": "auroswarm.testing",
+      "name": "ModelScriptError"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "ModelStep",
+      "module": "auroswarm.testing",
+      "name": "ModelStep"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "ModelStepSpec",
+      "module": "auroswarm.testing",
+      "name": "ModelStepSpec"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "ScriptedModel",
+      "module": "auroswarm.testing",
+      "name": "ScriptedModel"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "UnconsumedModelSteps",
+      "module": "auroswarm.testing",
+      "name": "UnconsumedModelSteps"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "UnexpectedModelCall",
+      "module": "auroswarm.testing",
+      "name": "UnexpectedModelCall"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "assistant_message",
+      "module": "auroswarm.testing",
+      "name": "assistant_message"
+    },
+    {
+      "canonical_module": "auroswarm.testing.model",
+      "canonical_name": "function_call",
+      "module": "auroswarm.testing",
+      "name": "function_call"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "InvalidSandboxStep",
+      "module": "auroswarm.testing",
+      "name": "InvalidSandboxStep"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "SandboxCall",
+      "module": "auroswarm.testing",
+      "name": "SandboxCall"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "SandboxCallMatcherError",
+      "module": "auroswarm.testing",
+      "name": "SandboxCallMatcherError"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "ScriptedSandboxSession",
+      "module": "auroswarm.testing",
+      "name": "ScriptedSandboxSession"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "SandboxScriptError",
+      "module": "auroswarm.testing",
+      "name": "SandboxScriptError"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "SandboxStepSpec",
+      "module": "auroswarm.testing",
+      "name": "SandboxStepSpec"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "UnconsumedSandboxSteps",
+      "module": "auroswarm.testing",
+      "name": "UnconsumedSandboxSteps"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "UnexpectedSandboxCall",
+      "module": "auroswarm.testing",
+      "name": "UnexpectedSandboxCall"
+    },
+    {
+      "canonical_module": "auroswarm.testing.sandbox",
+      "canonical_name": "scripted_sandbox_session",
+      "module": "auroswarm.testing",
+      "name": "scripted_sandbox_session"
+    },
+    {
+      "canonical_module": "auroswarm.extensions.sandbox.modal",
+      "canonical_name": "ModalCloudBucketMountStrategy",
+      "module": "auroswarm.extensions.sandbox",
+      "name": "ModalCloudBucketMountStrategy"
+    },
+    {
+      "canonical_module": "auroswarm.extensions.sandbox.modal",
+      "canonical_name": "ModalSandboxClient",
+      "module": "auroswarm.extensions.sandbox",
+      "name": "ModalSandboxClient"
+    },
+    {
+      "canonical_module": "auroswarm.extensions.sandbox.modal",
+      "canonical_name": "ModalSandboxClientOptions",
+      "module": "auroswarm.extensions.sandbox",
+      "name": "ModalSandboxClientOptions"
+    },
+    {
+      "canonical_module": "auroswarm.extensions.sandbox.vercel",
+      "canonical_name": "VercelSandboxClient",
+      "module": "auroswarm.extensions.sandbox",
+      "name": "VercelSandboxClient"
+    },
+    {
+      "canonical_module": "auroswarm.extensions.sandbox.vercel",
+      "canonical_name": "VercelSandboxClientOptions",
+      "module": "auroswarm.extensions.sandbox",
+      "name": "VercelSandboxClientOptions"
+    },
+    {
+      "canonical_module": "auroswarm.voice.input",
+      "canonical_name": "AudioInput",
+      "module": "auroswarm.voice",
+      "name": "AudioInput"
+    },
+    {
+      "canonical_module": "auroswarm.voice.input",
+      "canonical_name": "StreamedAudioInput",
+      "module": "auroswarm.voice",
+      "name": "StreamedAudioInput"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "STTModel",
+      "module": "auroswarm.voice",
+      "name": "STTModel"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "STTModelSettings",
+      "module": "auroswarm.voice",
+      "name": "STTModelSettings"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "TTSCustomVoice",
+      "module": "auroswarm.voice",
+      "name": "TTSCustomVoice"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "TTSModel",
+      "module": "auroswarm.voice",
+      "name": "TTSModel"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "TTSModelSettings",
+      "module": "auroswarm.voice",
+      "name": "TTSModelSettings"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "TTSVoice",
+      "module": "auroswarm.voice",
+      "name": "TTSVoice"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "VoiceModelProvider",
+      "module": "auroswarm.voice",
+      "name": "VoiceModelProvider"
+    },
+    {
+      "canonical_module": "auroswarm.voice.result",
+      "canonical_name": "StreamedAudioResult",
+      "module": "auroswarm.voice",
+      "name": "StreamedAudioResult"
+    },
+    {
+      "canonical_module": "auroswarm.voice.workflow",
+      "canonical_name": "SingleAgentVoiceWorkflow",
+      "module": "auroswarm.voice",
+      "name": "SingleAgentVoiceWorkflow"
+    },
+    {
+      "canonical_module": "auroswarm.voice.models.openai_model_provider",
+      "canonical_name": "OpenAIVoiceModelProvider",
+      "module": "auroswarm.voice",
+      "name": "OpenAIVoiceModelProvider"
+    },
+    {
+      "canonical_module": "auroswarm.voice.models.openai_stt",
+      "canonical_name": "OpenAISTTModel",
+      "module": "auroswarm.voice",
+      "name": "OpenAISTTModel"
+    },
+    {
+      "canonical_module": "auroswarm.voice.models.openai_tts",
+      "canonical_name": "OpenAITTSModel",
+      "module": "auroswarm.voice",
+      "name": "OpenAITTSModel"
+    },
+    {
+      "canonical_module": "auroswarm.voice.events",
+      "canonical_name": "VoiceStreamEventAudio",
+      "module": "auroswarm.voice",
+      "name": "VoiceStreamEventAudio"
+    },
+    {
+      "canonical_module": "auroswarm.voice.events",
+      "canonical_name": "VoiceStreamEventLifecycle",
+      "module": "auroswarm.voice",
+      "name": "VoiceStreamEventLifecycle"
+    },
+    {
+      "canonical_module": "auroswarm.voice.events",
+      "canonical_name": "VoiceStreamEvent",
+      "module": "auroswarm.voice",
+      "name": "VoiceStreamEvent"
+    },
+    {
+      "canonical_module": "auroswarm.voice.events",
+      "canonical_name": "VoiceStreamEventError",
+      "module": "auroswarm.voice",
+      "name": "VoiceStreamEventError"
+    },
+    {
+      "canonical_module": "auroswarm.voice.pipeline",
+      "canonical_name": "VoicePipeline",
+      "module": "auroswarm.voice",
+      "name": "VoicePipeline"
+    },
+    {
+      "canonical_module": "auroswarm.voice.pipeline_config",
+      "canonical_name": "VoicePipelineConfig",
+      "module": "auroswarm.voice",
+      "name": "VoicePipelineConfig"
+    },
+    {
+      "canonical_module": "auroswarm.voice.utils",
+      "canonical_name": "get_sentence_based_splitter",
+      "module": "auroswarm.voice",
+      "name": "get_sentence_based_splitter"
+    },
+    {
+      "canonical_module": "auroswarm.voice.workflow",
+      "canonical_name": "VoiceWorkflowHelper",
+      "module": "auroswarm.voice",
+      "name": "VoiceWorkflowHelper"
+    },
+    {
+      "canonical_module": "auroswarm.voice.workflow",
+      "canonical_name": "VoiceWorkflowBase",
+      "module": "auroswarm.voice",
+      "name": "VoiceWorkflowBase"
+    },
+    {
+      "canonical_module": "auroswarm.voice.workflow",
+      "canonical_name": "SingleAgentWorkflowCallbacks",
+      "module": "auroswarm.voice",
+      "name": "SingleAgentWorkflowCallbacks"
+    },
+    {
+      "canonical_module": "auroswarm.voice.model",
+      "canonical_name": "StreamedTranscriptionSession",
+      "module": "auroswarm.voice",
+      "name": "StreamedTranscriptionSession"
+    },
+    {
+      "canonical_module": "auroswarm.voice.models.openai_stt",
+      "canonical_name": "OpenAISTTTranscriptionSession",
+      "module": "auroswarm.voice",
+      "name": "OpenAISTTTranscriptionSession"
+    },
+    {
+      "canonical_module": "auroswarm.voice.exceptions",
+      "canonical_name": "STTWebsocketConnectionError",
+      "module": "auroswarm.voice",
+      "name": "STTWebsocketConnectionError"
+    }
+  ],
+  "optional_dependencies": {
+    "aiohttp": {
+      "extra": "cloudflare"
+    },
+    "aiosqlite": {
+      "requirement": "aiosqlite>=0.21.0"
+    },
+    "cryptography": {
+      "extra": "encrypt"
+    },
+    "dapr": {
+      "extra": "dapr"
+    },
+    "modal": {
+      "extra": "modal"
+    },
+    "numpy": {
+      "extra": "voice"
+    },
+    "pymongo": {
+      "extra": "mongodb"
+    },
+    "redis": {
+      "extra": "redis"
+    },
+    "sqlalchemy": {
+      "extra": "sqlalchemy"
+    },
+    "vercel": {
+      "extra": "vercel",
+      "unsupported_platforms": [
+        "win32"
+      ]
+    }
+  },
+  "modules": {
+    "auroswarm.extensions.memory": {
+      "optional_bindings": {
+        "AsyncSQLiteSession": "aiosqlite",
+        "DAPR_CONSISTENCY_EVENTUAL": "dapr",
+        "DAPR_CONSISTENCY_STRONG": "dapr",
+        "DaprSession": "dapr",
+        "EncryptedSession": "cryptography",
+        "MongoDBSession": "pymongo",
+        "RedisSession": "redis",
+        "SQLAlchemySession": "sqlalchemy"
+      },
+      "optional_exports": {}
+    },
+    "auroswarm.extensions.sandbox": {
+      "optional_bindings": {},
+      "optional_exports": {
+        "CloudflareBucketMountConfig": "aiohttp",
+        "CloudflareBucketMountStrategy": "aiohttp",
+        "CloudflareSandboxClient": "aiohttp",
+        "CloudflareSandboxClientOptions": "aiohttp",
+        "CloudflareSandboxSession": "aiohttp",
+        "CloudflareSandboxSessionState": "aiohttp",
+        "ModalCloudBucketMountStrategy": "modal",
+        "ModalSandboxClient": "modal",
+        "ModalSandboxClientOptions": "modal",
+        "ModalSandboxSession": "modal",
+        "ModalSandboxSessionState": "modal",
+        "VercelCloudBucketMountStrategy": "vercel",
+        "VercelSandboxClient": "vercel",
+        "VercelSandboxClientOptions": "vercel",
+        "VercelSandboxSession": "vercel",
+        "VercelSandboxSessionState": "vercel"
+      }
+    },
+    "auroswarm.realtime.testing": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.testing": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.testing.model": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.testing.sandbox": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice": {
+      "optional_bindings": {
+        "AudioInput": "numpy",
+        "OpenAISTTModel": "numpy",
+        "OpenAISTTTranscriptionSession": "numpy",
+        "OpenAITTSModel": "numpy",
+        "OpenAIVoiceModelProvider": "numpy",
+        "STTModel": "numpy",
+        "STTModelSettings": "numpy",
+        "STTWebsocketConnectionError": "numpy",
+        "SingleAgentVoiceWorkflow": "numpy",
+        "SingleAgentWorkflowCallbacks": "numpy",
+        "StreamedAudioInput": "numpy",
+        "StreamedAudioResult": "numpy",
+        "StreamedTranscriptionSession": "numpy",
+        "TTSCustomVoice": "numpy",
+        "TTSModel": "numpy",
+        "TTSModelSettings": "numpy",
+        "TTSVoice": "numpy",
+        "VoiceModelProvider": "numpy",
+        "VoicePipeline": "numpy",
+        "VoicePipelineConfig": "numpy",
+        "VoiceStreamEvent": "numpy",
+        "VoiceStreamEventAudio": "numpy",
+        "VoiceStreamEventError": "numpy",
+        "VoiceStreamEventLifecycle": "numpy",
+        "VoiceWorkflowBase": "numpy",
+        "VoiceWorkflowHelper": "numpy",
+        "get_sentence_based_splitter": "numpy"
+      },
+      "optional_exports": {}
+    },
+    "auroswarm.voice.events": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.exceptions": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.input": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.imports": {
+      "optional_bindings": {
+        "np": "numpy",
+        "npt": "numpy",
+        "websockets": "numpy"
+      },
+      "optional_exports": {}
+    },
+    "auroswarm.voice.model": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.models.openai_model_provider": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.models.openai_stt": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.models.openai_tts": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.pipeline": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.pipeline_config": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.result": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.testing": {
+      "optional_bindings": {
+        "STTCall": "numpy",
+        "STTSessionCall": "numpy",
+        "ScriptedSTTModel": "numpy",
+        "ScriptedTTSModel": "numpy",
+        "ScriptedTranscriptionSession": "numpy",
+        "ScriptedVoiceWorkflow": "numpy",
+        "TTSCall": "numpy",
+        "TTSResult": "numpy",
+        "UnconsumedVoiceSteps": "numpy",
+        "UnexpectedVoiceCall": "numpy",
+        "VoiceScriptError": "numpy",
+        "pcm16_samples": "numpy"
+      },
+      "optional_exports": {}
+    },
+    "auroswarm.voice.utils": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    },
+    "auroswarm.voice.workflow": {
+      "optional_bindings": {},
+      "optional_exports": {}
+    }
+  },
+  "public_class_contracts": [
+    {
+      "abstract_members": [
+        "create_session",
+        "model_name",
+        "transcribe"
+      ],
+      "class_name": "STTModel",
+      "module": "auroswarm.voice.model"
+    },
+    {
+      "abstract_members": [
+        "close",
+        "transcribe_turns"
+      ],
+      "class_name": "StreamedTranscriptionSession",
+      "module": "auroswarm.voice.model"
+    },
+    {
+      "abstract_members": [
+        "model_name",
+        "run"
+      ],
+      "class_name": "TTSModel",
+      "module": "auroswarm.voice.model"
+    },
+    {
+      "abstract_members": [
+        "get_stt_model",
+        "get_tts_model"
+      ],
+      "class_name": "VoiceModelProvider",
+      "module": "auroswarm.voice.model"
+    },
+    {
+      "abstract": false,
+      "class_name": "OpenAIVoiceModelProvider",
+      "module": "auroswarm.voice.models.openai_model_provider"
+    },
+    {
+      "abstract": false,
+      "class_name": "OpenAISTTModel",
+      "module": "auroswarm.voice.models.openai_stt"
+    },
+    {
+      "abstract": false,
+      "class_name": "OpenAISTTTranscriptionSession",
+      "module": "auroswarm.voice.models.openai_stt"
+    },
+    {
+      "abstract": false,
+      "class_name": "OpenAITTSModel",
+      "module": "auroswarm.voice.models.openai_tts"
+    },
+    {
+      "abstract_members": [
+        "run"
+      ],
+      "class_name": "VoiceWorkflowBase",
+      "module": "auroswarm.voice.workflow"
+    },
+    {
+      "abstract": false,
+      "class_name": "SingleAgentVoiceWorkflow",
+      "module": "auroswarm.voice.workflow"
+    }
+  ],
+  "public_properties": [
+    {
+      "class_name": "RunResultBase",
+      "module": "auroswarm.result",
+      "names": [
+        "checkpoint_reason"
+      ]
+    },
+    {
+      "class_name": "RunResult",
+      "module": "auroswarm.result",
+      "names": [
+        "checkpoint_reason"
+      ]
+    },
+    {
+      "class_name": "RunResultStreaming",
+      "module": "auroswarm.result",
+      "names": [
+        "failure_stage",
+        "checkpoint_reason"
+      ]
+    },
+    {
+      "class_name": "RunInputQueue",
+      "module": "auroswarm.run_config",
+      "names": [
+        "pending_input"
+      ]
+    },
+    {
+      "class_name": "RunState",
+      "module": "auroswarm.run_state",
+      "names": [
+        "pending_input",
+        "checkpoint_reason",
+        "has_remaining_turns"
+      ]
+    },
+    {
+      "class_name": "RetryPolicyContext",
+      "module": "auroswarm.retry",
+      "names": [
+        "response_started",
+        "replay_safety",
+        "stateful_request"
+      ]
+    },
+    {
+      "class_name": "ScriptedModel",
+      "module": "auroswarm.testing.model",
+      "names": [
+        "calls",
+        "remaining_steps",
+        "first_call",
+        "last_call"
+      ]
+    },
+    {
+      "class_name": "ScriptedRealtimeModel",
+      "module": "auroswarm.realtime.testing",
+      "names": [
+        "listeners",
+        "connect_calls",
+        "sent_events",
+        "remaining_steps"
+      ]
+    },
+    {
+      "factory_name": "scripted_sandbox_session",
+      "module": "auroswarm.testing.sandbox",
+      "names": [
+        "calls",
+        "remaining_steps"
+      ]
+    },
+    {
+      "class_name": "ScriptedSTTModel",
+      "module": "auroswarm.voice.testing",
+      "names": [
+        "calls",
+        "session_calls",
+        "created_sessions"
+      ]
+    },
+    {
+      "class_name": "ScriptedTTSModel",
+      "module": "auroswarm.voice.testing",
+      "names": [
+        "calls"
+      ]
+    },
+    {
+      "class_name": "ScriptedVoiceWorkflow",
+      "module": "auroswarm.voice.testing",
+      "names": [
+        "transcriptions"
+      ]
+    },
+    {
+      "class_name": "STTModel",
+      "module": "auroswarm.voice.model",
+      "names": [
+        "model_name"
+      ]
+    },
+    {
+      "class_name": "TTSModel",
+      "module": "auroswarm.voice.model",
+      "names": [
+        "model_name"
+      ]
+    },
+    {
+      "class_name": "OpenAISTTModel",
+      "module": "auroswarm.voice.models.openai_stt",
+      "names": [
+        "model_name"
+      ]
+    },
+    {
+      "class_name": "OpenAITTSModel",
+      "module": "auroswarm.voice.models.openai_tts",
+      "names": [
+        "model_name"
+      ]
+    },
+    {
+      "class_name": "OpenAIVoiceModelProvider",
+      "module": "auroswarm.voice.models.openai_model_provider",
+      "names": [
+        "agent_registration"
+      ]
+    },
+    {
+      "class_name": "SandboxSessionState",
+      "module": "auroswarm.sandbox.session.sandbox_session_state",
+      "names": [
+        "mount_authority_redacted",
+        "mount_authority_rebound"
+      ]
+    },
+    {
+      "class_name": "ScriptedSandboxSession",
+      "module": "auroswarm.testing",
+      "names": [
+        "calls",
+        "remaining_steps"
+      ]
+    }
+  ],
+  "public_type_aliases": [
+    {
+      "module": "auroswarm.voice.model",
+      "name": "TTSVoice"
+    },
+    {
+      "module": "auroswarm.voice.events",
+      "name": "VoiceStreamEvent"
+    },
+    {
+      "module": "agents",
+      "name": "OutputGuardrailBlockedMessageFormatter"
+    }
+  ],
+  "public_typed_dicts": [
+    {
+      "class_name": "WebSearchToolImageSettings",
+      "module": "agents",
+      "names": [
+        "max_results",
+        "caption"
+      ]
+    },
+    {
+      "class_name": "ImageGenerationToolConfig",
+      "module": "agents",
+      "names": [
+        "type",
+        "action",
+        "background",
+        "input_fidelity",
+        "input_image_mask",
+        "model",
+        "moderation",
+        "output_compression",
+        "output_format",
+        "partial_images",
+        "quality",
+        "size"
+      ]
+    },
+    {
+      "class_name": "ModelStepSpec",
+      "module": "auroswarm.testing.model",
+      "names": [
+        "output",
+        "usage",
+        "response_id",
+        "request_id",
+        "raw_usage",
+        "error",
+        "responder",
+        "stream_events",
+        "retry_advice",
+        "checkpoint_reason",
+        "end_turn"
+      ]
+    },
+    {
+      "class_name": "SandboxStepSpec",
+      "module": "auroswarm.testing.sandbox",
+      "names": [
+        "method",
+        "match",
+        "result",
+        "responder",
+        "error"
+      ]
+    },
+    {
+      "class_name": "RealtimeConnectCall",
+      "module": "auroswarm.realtime.testing",
+      "names": [
+        "api_key_provided",
+        "headers_provided",
+        "url",
+        "initial_model_settings",
+        "playback_tracker",
+        "call_id"
+      ]
+    },
+    {
+      "class_name": "TTSCustomVoice",
+      "module": "auroswarm.voice",
+      "names": [
+        "id"
+      ]
+    }
+  ]
+}

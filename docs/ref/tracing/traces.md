@@ -1,0 +1,3 @@
+# `Traces`
+
+::: auroswarm.tracing.traces

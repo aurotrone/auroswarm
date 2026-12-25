@@ -1,0 +1,3 @@
+# `Setup`
+
+::: auroswarm.tracing.setup

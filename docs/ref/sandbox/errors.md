@@ -1,0 +1,3 @@
+# `Errors`
+
+::: auroswarm.sandbox.errors

@@ -1,0 +1,3 @@
+# `Exceptions`
+
+::: auroswarm.voice.exceptions

@@ -1,0 +1,3 @@
+# `Pipeline`
+
+::: auroswarm.voice.pipeline

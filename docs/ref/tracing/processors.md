@@ -1,0 +1,3 @@
+# `Processors`
+
+::: auroswarm.tracing.processors

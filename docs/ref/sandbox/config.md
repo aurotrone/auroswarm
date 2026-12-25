@@ -1,0 +1,3 @@
+# `Config`
+
+::: auroswarm.sandbox.config

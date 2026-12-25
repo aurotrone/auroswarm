@@ -1,0 +1,3 @@
+# `Context`
+
+::: auroswarm.tracing.context

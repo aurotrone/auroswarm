@@ -1,0 +1,3 @@
+# `Usage`
+
+::: auroswarm.usage

@@ -1,0 +1,3 @@
+# `Input`
+
+::: auroswarm.voice.input

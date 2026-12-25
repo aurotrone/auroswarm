@@ -1,0 +1,3 @@
+# `Events`
+
+::: auroswarm.voice.events

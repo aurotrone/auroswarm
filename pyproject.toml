@@ -100,7 +100,7 @@ temporal = [
 [dependency-groups]
 dev = [
   "mypy",
-  "ruff==0.17.1",
+  "ruff==0.17.8",
   "pytest>=9.0.3",
   "pytest-asyncio",
   "pytest-mock>=3.14.0",
